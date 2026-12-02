@@ -7,15 +7,11 @@ SPDX-License-Identifier: Apache-2.0
 
 ## Summary
 
-Describe the bug and the change that fixes it.
+Describe what changed and why.
 
 ## Related issues
 
 Link relevant issues, if any.
-
-## Validation
-
-Describe the tests or other checks performed and their results. Include a regression test where appropriate, or explain why testing was not performed.
 
 ## Checklist
 

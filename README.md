@@ -14,13 +14,13 @@ Shared community guidelines and reusable GitHub Actions workflows for the PROSAF
 - [Contributing guidelines](CONTRIBUTING.md): how to report issues and propose changes.
 - [Code of conduct](CODE_OF_CONDUCT.md): expectations for participation.
 - [Security policy](SECURITY.md): how to report suspected vulnerabilities privately.
-- [Issue templates](.github/ISSUE_TEMPLATE/) and [pull request templates](.github/PULL_REQUEST_TEMPLATE/): structured descriptions for contributions.
+- [Issue templates](.github/ISSUE_TEMPLATE/) and the [pull request template](.github/PULL_REQUEST_TEMPLATE.md): structured descriptions for contributions.
 
 These files are organization defaults for eligible repositories that do not provide their own corresponding files. The [private vulnerability reporting form](.github/VULNERABILITY_REPORT.yml) is also shared; its availability depends on private vulnerability reporting being enabled in the affected repository.
 
 ## Agent guidelines
 
-[AGENTS.md](AGENTS.md) describes conventions for AI-assisted contributions. It is not automatically inherited by other repositories and thus need to be copied to new repositories.
+[AGENTS.md](AGENTS.md) describes shared conventions for AI-assisted contributions. It is not automatically inherited by other repositories. The [repository template](https://github.com/PROSAFE-TWIN/TEMPLATE) includes local agent instructions directing agents to fetch these central guidelines, with space for repository-specific additions. Fetching depends on the agent's capabilities and network access.
 
 ## Shared workflows
 
