@@ -30,6 +30,16 @@ Choose the relevant issue template and provide enough context for maintainers to
 
 Only submit material you have the right to contribute. Contributions are subject to the receiving repository's license and any applicable contribution terms.
 
+## Commit messages and pull request titles
+
+Use [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/) for commit messages and pull request titles:
+
+```text
+feat: add sensor validation
+fix(parser): handle missing timestamps
+docs: clarify installation instructions
+```
+
 ## License and copyright
 
 Use the receiving repository's `LICENSE` and existing file-specific metadata. Add an SPDX header to new files, using the actual copyright holder, the applicable SPDX license identifier, and the appropriate comment syntax. For example, a Fraunhofer-owned file licensed under Apache-2.0 may use:

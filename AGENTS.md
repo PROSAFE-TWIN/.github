@@ -25,6 +25,7 @@ SPDX-License-Identifier: Apache-2.0
 
 ## Style
 
+- Use [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/) for commit messages and pull request titles.
 - Document functions and classes according to the language and repository conventions, including their purpose and any non-obvious behavior.
 - Keep naming, formatting, and commenting consistent with the surrounding code.
 - Write clear, maintainable code and use comments to explain intent or non-obvious decisions.
