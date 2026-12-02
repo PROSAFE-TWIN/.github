@@ -3,7 +3,7 @@
 
 # This file was developed with AI assistance.
 
-name: REUSE compliance
+name: REUSE License and Copyright Compliance
 
 on:
   pull_request:

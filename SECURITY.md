@@ -7,8 +7,6 @@ SPDX-License-Identifier: Apache-2.0
 
 # Security Policy
 
-This policy applies unless a repository provides its own security policy.
-
 ## Reporting a vulnerability
 
 Do not report suspected vulnerabilities through public issues, discussions, or pull requests.

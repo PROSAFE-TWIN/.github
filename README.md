@@ -28,7 +28,7 @@ The [REUSE workflow](.github/workflows/reuse-license-and-copyright-compliance.ym
 To run it on pull requests, add the following workflow to the repository after the shared workflow is available on `main`:
 
 ```yaml
-name: REUSE
+name: REUSE License and Copyright Compliance
 
 on:
   pull_request:
