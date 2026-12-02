@@ -7,38 +7,29 @@ SPDX-License-Identifier: Apache-2.0
 
 # PROSAFE-TWIN GitHub organization
 
-This repository contains shared resources and configuration for the PROSAFE-TWIN GitHub organization.
+Shared community guidelines and reusable GitHub Actions workflows for the PROSAFE-TWIN organization.
 
-## Shared community files
+## Community resources
 
-The [contributing guidelines](CONTRIBUTING.md), [code of conduct](CODE_OF_CONDUCT.md), [security policy](SECURITY.md), [private vulnerability reporting form](.github/VULNERABILITY_REPORT.yml), [issue templates](.github/ISSUE_TEMPLATE/), and [pull request templates](.github/PULL_REQUEST_TEMPLATE/) are organization defaults. GitHub uses these files for eligible repositories that do not provide their own corresponding files. Choose `bug_fix.md`, `feature.md`, or `maintenance.md` by adding the filename with the `template` query parameter to the PR creation URL; no template is selected automatically. This repository must be public and the defaults must be on its default branch to take effect; repository-specific files take precedence.
+- [Contributing guidelines](CONTRIBUTING.md): how to report issues and propose changes.
+- [Code of conduct](CODE_OF_CONDUCT.md): expectations for participation.
+- [Security policy](SECURITY.md): how to report suspected vulnerabilities privately.
+- [Issue templates](.github/ISSUE_TEMPLATE/) and [pull request templates](.github/PULL_REQUEST_TEMPLATE/): structured descriptions for contributions.
 
-Private vulnerability reporting must also be enabled for each repository or through an organization security configuration; the form alone does not enable it. See [GitHub's setup instructions](https://docs.github.com/en/code-security/how-tos/report-and-fix-vulnerabilities/configure-vulnerability-reporting/configure-for-a-repository).
+These files are organization defaults for eligible repositories that do not provide their own corresponding files. The [private vulnerability reporting form](.github/VULNERABILITY_REPORT.yml) is also shared; its availability depends on private vulnerability reporting being enabled in the affected repository.
 
 ## Agent guidelines
 
-[AGENTS.md](AGENTS.md) provides shared guidance, but GitHub does not automatically distribute it to other repositories. To apply it organization-wide to supported Copilot features, an organization owner can copy its instructions into **Settings > Copilot > Custom instructions**. These settings require Copilot Business or Enterprise and do not apply to local client sessions. See [GitHub's instructions](https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/add-custom-instructions/add-organization-instructions).
+[AGENTS.md](AGENTS.md) describes conventions for AI-assisted contributions. It is not automatically inherited by other repositories and thus need to be copied to new repositories.
 
-## Shared workflows and actions
+## Shared workflows
 
-### REUSE license and copyright compliance workflow
+The [organization checks workflow](.github/workflows/organization-checks.yml) is the shared entry point for shared, organization-wide repository checks, for example license and copyright checks.
 
-The [REUSE workflow](.github/workflows/reuse-license-and-copyright-compliance.yml) checks the calling repository for license and copyright metadata. Each repository must provide its own REUSE metadata and license texts. See the [REUSE tutorial](https://reuse.software/tutorial/).
+Every repository needs a workflow to call these shared organization checks - shared workflows are not inherited automatically. Callers reference `main` and receive updates to the shared checks without local workflow changes. Their events, token permissions, and available secrets constrain which checks can run.
 
-To run it on pull requests, add the following workflow to the repository after the shared workflow is available on `main`:
+Each repository supplies its own copyright and license metadata and license texts. Contributors can check compliance locally with the [REUSE tool](https://reuse.software/):
 
-```yaml
-name: REUSE License and Copyright Compliance
-
-on:
-  pull_request:
-
-permissions:
-  contents: read
-
-jobs:
-  reuse:
-    uses: PROSAFE-TWIN/.github/.github/workflows/reuse-license-and-copyright-compliance.yml@main
+```sh
+reuse lint
 ```
-
-For a required status check, select the check reported by this workflow after its first run. Alternatively, if supported by your GitHub plan, require the shared workflow in an organization ruleset. Test existing repositories for REUSE compliance before enforcing the check.

@@ -1,0 +1,16 @@
+# SPDX-FileCopyrightText: Fraunhofer-Gesellschaft zur Förderung der angewandten Forschung e.V.
+# SPDX-License-Identifier: Apache-2.0
+
+# This file was developed with AI assistance.
+
+name: Organization checks
+
+on:
+  workflow_call:
+
+permissions:
+  contents: read
+
+jobs:
+  reuse:
+    uses: ./.github/workflows/reuse-license-and-copyright-compliance.yml
