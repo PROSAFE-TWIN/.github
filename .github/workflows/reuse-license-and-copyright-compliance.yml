@@ -1,0 +1,23 @@
+# SPDX-FileCopyrightText: Fraunhofer-Gesellschaft zur Förderung der angewandten Forschung e.V.
+# SPDX-License-Identifier: Apache-2.0
+
+# This file was developed with AI assistance.
+
+name: REUSE compliance
+
+on:
+  pull_request:
+  workflow_call:
+
+permissions:
+  contents: read
+
+jobs:
+  reuse:
+    name: REUSE License and Copyright Compliance
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7.0.1
+      - name: Check REUSE compliance
+        uses: fsfe/reuse-action@v6.0.0
