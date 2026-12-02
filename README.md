@@ -34,4 +34,4 @@ Each repository supplies its own copyright and license metadata and license text
 reuse lint
 ```
 
-<!-- Test PR: verify organization checks; close without merging after validation. -->
+<!-- Test PR: verify current organization checks; close without merging. Run e32a4f70. -->
