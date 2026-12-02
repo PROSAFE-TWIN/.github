@@ -33,3 +33,5 @@ Each repository supplies its own copyright and license metadata and license text
 ```sh
 reuse lint
 ```
+
+<!-- Test PR: verify organization checks; close without merging after validation. -->
