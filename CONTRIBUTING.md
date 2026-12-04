@@ -30,6 +30,18 @@ Choose the relevant issue template and provide enough context for maintainers to
 
 Only submit material you have the right to contribute. Contributions are subject to the receiving repository's license and any applicable contribution terms.
 
+## Documentation and reproducibility
+
+Document contributions so others can install, use, reproduce, and extend them. As applicable to the repository and change, provide:
+
+- Installation requirements, configuration, and troubleshooting guidance.
+- API documentation, architecture and integration details, and examples or step-by-step tutorials.
+- Reproducible instructions for running examples, notebooks, tests, and reference deployments, including dependencies and input requirements.
+- For models and analysis, the intended use, assumptions, limitations, and interpretation of uncertainty.
+- For datasets, metadata describing provenance, structure, access, licensing, and reuse conditions; document restrictions and anonymization procedures where applicable.
+
+Keep documentation and examples current with the implementation. Use synthetic or authorized data in public examples, and do not publish sensitive data or material without the necessary permissions.
+
 ## Commit messages and pull request titles
 
 Use [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/) for commit messages and pull request titles:

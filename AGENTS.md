@@ -15,6 +15,9 @@ SPDX-License-Identifier: Apache-2.0
 ## Documentation and verification
 
 - Update relevant documentation and tests when changing behavior.
+- Where applicable, document installation, configuration, APIs, architecture, troubleshooting, and reproducible examples or tutorials.
+- Document model assumptions, limitations, and uncertainty; for datasets, document provenance, access, licensing, and reuse conditions.
+- Use synthetic or authorized data in public examples; do not expose sensitive data or publish material without permission.
 - Run the applicable checks and report any that could not be run.
 
 ## Licensing and AI disclosure
