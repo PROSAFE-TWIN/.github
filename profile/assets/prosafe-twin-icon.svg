@@ -1,0 +1,32 @@
+<!--
+Copyright 2026 Fraunhofer-Gesellschaft zur Förderung der angewandten Forschung e. V.
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+
+SPDX-FileCopyrightText: Fraunhofer-Gesellschaft zur Förderung der angewandten Forschung e.V.
+SPDX-License-Identifier: Apache-2.0
+-->
+<!-- This file was developed with AI assistance. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-10 -10 140 140">
+  <g transform="translate(-552 -120)">
+    <path d="M639.6,212.5h-79.1c-2.6,0-4.6-2.1-4.6-4.6v-79.1c0-2.6,2.1-4.6,4.6-4.6h79.1c2.6,0,4.6,2.1,4.6,4.6v79.1c0,2.6-2.1,4.6-4.6,4.6ZM565.1,203.2h69.9v-69.9h-69.9v69.9Z" fill="#4f70c4"/>
+    <path d="M664.4,237.1h-9.2v-9.2h4.6v-4.6h9.2v9.2c0,2.6-2.1,4.6-4.6,4.6Z" fill="#8fa9ea"/>
+    <rect x="614.7" y="227.8" width="20.2" height="9.2" fill="#8fa9ea"/>
+    <path d="M594.5,237.1h-9.2c-2.6,0-4.6-2.1-4.6-4.6v-9.2h9.2v4.6h4.6v9.2Z" fill="#8fa9ea"/>
+    <rect x="580.6" y="183.5" width="9.2" height="19.9" fill="#8fa9ea"/>
+    <path d="M589.9,163.6h-9.2v-9.2c0-2.6,2.1-4.6,4.6-4.6h9.2v9.2h-4.6v4.6Z" fill="#8fa9ea"/>
+    <rect x="614.7" y="149.8" width="20.2" height="9.2" fill="#8fa9ea"/>
+    <path d="M669,163.6h-9.2v-4.6h-4.6v-9.2h9.2c2.6,0,4.6,2.1,4.6,4.6v9.2Z" fill="#8fa9ea"/>
+    <rect x="659.8" y="183.5" width="9.2" height="19.9" fill="#8fa9ea"/>
+  </g>
+</svg>
