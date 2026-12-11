@@ -1,4 +1,18 @@
 <!--
+Copyright 2026 Fraunhofer-Gesellschaft zur Förderung der angewandten Forschung e. V.
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+
 SPDX-FileCopyrightText: Fraunhofer-Gesellschaft zur Förderung der angewandten Forschung e.V.
 SPDX-License-Identifier: Apache-2.0
 -->
@@ -16,6 +30,9 @@ SPDX-License-Identifier: Apache-2.0
 ## Documentation and verification
 
 - Update relevant documentation and tests when changing behavior.
+- Where applicable, document installation, configuration, APIs, architecture, troubleshooting, and reproducible examples or tutorials.
+- Document model assumptions, limitations, and uncertainty; for datasets, document provenance, access, licensing, and reuse conditions.
+- Use synthetic or authorized data in public examples; do not expose sensitive data or publish material without permission.
 - Run the applicable checks and report any that could not be run.
 
 ## Licensing and AI disclosure
@@ -26,6 +43,7 @@ SPDX-License-Identifier: Apache-2.0
 
 ## Style
 
+- Use [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/) for commit messages and pull request titles.
 - Document functions and classes according to the language and repository conventions, including their purpose and any non-obvious behavior.
 - Keep naming, formatting, and commenting consistent with the surrounding code.
 - Write clear, maintainable code and use comments to explain intent or non-obvious decisions.
