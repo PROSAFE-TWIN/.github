@@ -11,6 +11,7 @@ SPDX-License-Identifier: Apache-2.0
 
 - Read the receiving repository's contribution guidelines and follow its existing conventions before making changes.
 - Keep changes focused, preserve unrelated work, and avoid introducing unnecessary dependencies.
+- When drafting an issue or pull request, use the receiving repository's applicable template, including organization defaults where applicable.
 
 ## Documentation and verification
 
