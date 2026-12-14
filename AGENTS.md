@@ -37,7 +37,8 @@ SPDX-License-Identifier: Apache-2.0
 
 ## Licensing and AI disclosure
 
-- Follow the repository's license and REUSE metadata requirements. Preserve existing copyright and third-party license notices.
+- Add accurate SPDX copyright and license metadata for every file. Use `SPDX-FileCopyrightText` for the year(s) and actual copyright holder or author, and `SPDX-License-Identifier` for the applicable license. Use the repository's `LICENSE` when it applies, but do not overwrite existing file-specific metadata or a third-party license with the repository's default; preserve existing copyright notices and attribution.
+- Put the text for every used license in the repository's `LICENSES/` directory, named with its SPDX identifier, and reference the applicable license from each file with `SPDX-License-Identifier`. For files that cannot contain comments, use a neighboring `.license` file with the SPDX metadata. Follow REUSE conventions and run `reuse lint` if available.
 - If an AI assistant makes a non-trivial change to a file (anything beyond pure formatting, renames, or comment-only edits), add `This file was developed with AI assistance.` as a comment directly below its license header. If license metadata is maintained separately and the file has no header, put the comment near the top, after any required shebang or front matter.
 - For files that cannot contain comments, add the marker below the applicable SPDX metadata in a neighboring `.license` file, creating it with the correct copyright and license metadata if necessary. Do not duplicate an existing marker.
 

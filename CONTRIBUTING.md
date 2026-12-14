@@ -68,14 +68,16 @@ docs: clarify installation instructions
 
 ## License and copyright
 
-Use the receiving repository's `LICENSE` and existing file-specific metadata. Add an SPDX header to new files, using the actual copyright holder, the applicable SPDX license identifier, and the appropriate comment syntax. For example, a Fraunhofer-owned file licensed under Apache-2.0 may use:
+Every file must have accurate copyright and license metadata in SPDX format. Add SPDX metadata to new files and update it when making changes that require updating copyright information. Use `SPDX-FileCopyrightText` for the copyright holder or author, and `SPDX-License-Identifier` for the applicable license. Follow the receiving repository's `LICENSE` when it applies, but do not replace existing file-specific metadata or a third-party license with the repository's default license. Preserve existing copyright notices and attribution.
+
+Every license used in the repository must have its license text in the `LICENSES/` directory, named with its SPDX identifier (for example, `LICENSES/Apache-2.0.txt`). Reference the applicable license from each file using `SPDX-License-Identifier`. For formats that cannot contain comments, put the SPDX metadata in a neighboring `.license` file (for example, `diagram.png.license`). Place headers after any required shebang or front matter. For example, a Fraunhofer-owned file licensed under Apache-2.0 may use:
 
 ```python
 # SPDX-FileCopyrightText: Fraunhofer-Gesellschaft zur Förderung der angewandten Forschung e.V.
 # SPDX-License-Identifier: Apache-2.0
 ```
 
-Place the header after any required shebang or front matter. For files without comments, use a neighboring `.license` file (e.g. `diagram.png.license`). Preserve third-party licenses and attribution. Follow the [REUSE tutorial](https://reuse.software/tutorial/) and run `reuse lint` if available.
+Follow the [REUSE tutorial](https://reuse.software/tutorial/) and run `reuse lint` if available.
 
 ## AI-assisted contributions
 
