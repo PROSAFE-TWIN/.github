@@ -1,4 +1,18 @@
 <!--
+Copyright 2026 Fraunhofer-Gesellschaft zur Förderung der angewandten Forschung e. V.
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+
 SPDX-FileCopyrightText: Fraunhofer-Gesellschaft zur Förderung der angewandten Forschung e.V.
 SPDX-License-Identifier: Apache-2.0
 -->
@@ -30,16 +44,40 @@ Choose the relevant issue template and provide enough context for maintainers to
 
 Only submit material you have the right to contribute. Contributions are subject to the receiving repository's license and any applicable contribution terms.
 
+## Documentation and reproducibility
+
+Document contributions so others can install, use, reproduce, and extend them. As applicable to the repository and change, provide:
+
+- Installation requirements, configuration, and troubleshooting guidance.
+- API documentation, architecture and integration details, and examples or step-by-step tutorials.
+- Reproducible instructions for running examples, notebooks, tests, and reference deployments, including dependencies and input requirements.
+- For models and analysis, the intended use, assumptions, limitations, and interpretation of uncertainty.
+- For datasets, metadata describing provenance, structure, access, licensing, and reuse conditions; document restrictions and anonymization procedures where applicable.
+
+Keep documentation and examples current with the implementation. Use synthetic or authorized data in public examples, and do not publish sensitive data or material without the necessary permissions.
+
+## Commit messages and pull request titles
+
+Use [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/) for commit messages and pull request titles:
+
+```text
+feat: add sensor validation
+fix(parser): handle missing timestamps
+docs: clarify installation instructions
+```
+
 ## License and copyright
 
-Use the receiving repository's `LICENSE` and existing file-specific metadata. Add an SPDX header to new files, using the actual copyright holder, the applicable SPDX license identifier, and the appropriate comment syntax. For example, a Fraunhofer-owned file licensed under Apache-2.0 may use:
+Every file must have accurate copyright and license metadata in SPDX format. Add SPDX metadata to new files and update it when making changes that require updating copyright information. Use `SPDX-FileCopyrightText` for the copyright holder or author, and `SPDX-License-Identifier` for the applicable license. Follow the receiving repository's `LICENSE` when it applies, but do not replace existing file-specific metadata or a third-party license with the repository's default license. Preserve existing copyright notices and attribution.
+
+Every license used in the repository must have its license text in the `LICENSES/` directory, named with its SPDX identifier (for example, `LICENSES/Apache-2.0.txt`). Reference the applicable license from each file using `SPDX-License-Identifier`. For formats that cannot contain comments, put the SPDX metadata in a neighboring `.license` file (for example, `diagram.png.license`). Place headers after any required shebang or front matter. For example, a Fraunhofer-owned file licensed under Apache-2.0 may use:
 
 ```python
 # SPDX-FileCopyrightText: Fraunhofer-Gesellschaft zur Förderung der angewandten Forschung e.V.
 # SPDX-License-Identifier: Apache-2.0
 ```
 
-Place the header after any required shebang or front matter. For files without comments, use a neighboring `.license` file (e.g. `diagram.png.license`). Preserve third-party licenses and attribution. Follow the [REUSE tutorial](https://reuse.software/tutorial/) and run `reuse lint` if available.
+Follow the [REUSE tutorial](https://reuse.software/tutorial/) and run `reuse lint` if available.
 
 ## AI-assisted contributions
 
